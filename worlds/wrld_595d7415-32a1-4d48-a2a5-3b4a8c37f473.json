@@ -1,0 +1,3718 @@
+{
+  "version": 1,
+  "worldId": "wrld_595d7415-32a1-4d48-a2a5-3b4a8c37f473",
+  "generatedAt": "2026-12-11T09:02:07.646Z",
+  "refreshAfterSeconds": 300,
+  "roles": [
+    {
+      "key": "epic-vip-supporter",
+      "label": "Epic VIP Supporter",
+      "color": "#F1C40F",
+      "priority": 8,
+      "badge": true,
+      "staff": false,
+      "source": "discord"
+    },
+    {
+      "key": "vip-supporter",
+      "label": "VIP Supporter",
+      "color": "#9B59B6",
+      "priority": 7,
+      "badge": true,
+      "staff": false,
+      "source": "discord"
+    },
+    {
+      "key": "supporter",
+      "label": "Supporter",
+      "color": "#11806A",
+      "priority": 6,
+      "badge": true,
+      "staff": false,
+      "source": "discord"
+    },
+    {
+      "key": "tip-jar",
+      "label": "Tip Jar",
+      "color": "#2ECC71",
+      "priority": 5,
+      "badge": true,
+      "staff": false,
+      "source": "discord"
+    },
+    {
+      "key": "discord-member",
+      "label": "Discord Member",
+      "color": "#34D399",
+      "priority": 4,
+      "badge": true,
+      "staff": false,
+      "source": "discord"
+    }
+  ],
+  "members": [
+    {
+      "displayName": "'Schrödinger'",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "- Izunia -",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "- L̷e̷v̷i̷i̷ -",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "-'Orange'-",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "-Ryuu_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "-Tube-",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "-ZEN-",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "-_Rħėä_-",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "-ˏˋνιѕισηαяу ͙༉",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "1c4ntf1y",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "420JellyRoll",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "4ngelh0lic",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "?ABBY¿",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AKIMITSU 5",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ASilentDummy",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Aciz",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Agenesis_Shark",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Aisillinn",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Akimitsu_Takao",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AlantheAccursed",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ali3nBean",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Alice-Pomni",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AliceDemonAngel",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ally~Cat",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Alma Kasinagi",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AlmondKatto",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AlphaEm06",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AlpineWulfsige",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AmeliaEverly",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AnarchyEnder",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Angel Cookies",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Anna-the-angel",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AnnieOkami66758",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AquaHoshino5501",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Arcadia D",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Arctic-Vixen",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Artemís",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AshleyTheYeen",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Asmodeous-Caine",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AspenPanda",
+      "roles": [
+        "tip-jar",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AstralFatale",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AstralSlime",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Astral_Novarl",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AsĥD0êsThïñg§",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Atlas_jacolot",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AutoCreature3",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Awrful",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "A̷r̷k̷a̷n̷g̷el",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "B3L0V3D_M00N1E",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BB_B0UNSWEET",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BL00D MOON",
+      "roles": [
+        "epic-vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Beelzebunny13",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ben_killing_it",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Blackrose66",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BlameItOnTyson",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Blondie_1826",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BlueRiot_Volf",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BlushingRose252",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BrattyMenace",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BreakingDawn420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BriantheKitsune",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Brightpuppet_36",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Brycebohart",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Bubbles1362",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "BunnehDaAwtt",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CHID0RI",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CannibalWriter",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CarmeThetFox",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Carpfishn",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cashman0330",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CasualPixel",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cherokee232",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CherriFox",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ChillyTheDog",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cobraw0lff",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Comander zander",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CookieDoe1446",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CoolGurlzRule13",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cooldude aced2",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Corrupt Emperor",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cosmic_1967",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cosmok1tty",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cr1msnSlitx",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CrazyKit1205",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "CrimsonViperz",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Crimsonviper254",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Cyberdragon25",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "D3FAU1T",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DARSOULRX",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DaWitchy",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Da_LumaleeYT",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DaffyKat",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Daniel_Knight2",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Dapperking75",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DarkRabbit~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DarkShadow1329",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Dark_pheonix223",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DarkenedRose26",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Darkwolfie20",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DarkySabertooth",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DeathHunter133",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Deathangel828",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Demo~D~Flower",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DerpyDeathclaw",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Dixieッ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DomOfEnder",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Dominirican",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DonkeyNowYT",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "DreadNight04",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "EMMA_the_fox",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Eggs_Benedict87",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Empire101",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ender474",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Endless shroud",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Eternallyrogue",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Euphonium1",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "EvaShadow_YT",
+      "roles": [
+        "vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "FadedPanda420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Faded_Stars",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "FallenAngel9PL4",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "FallenLoner",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Fals",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Father_Green",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Faynerossa",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Fenrir_Dracmaw",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "FernTheFox",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Fireblaze26",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Floofy_Moon",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "FoxQueenM",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Friendlylionfis",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "FriskTheADHD1",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "F̸r̴a̷y̸a̶",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Galaxy_Vo1d",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Gardenmortal",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "GothicKitti",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "GrandNinjaHanzo",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Gremmy04",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "H A R L E _V A",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Healer4372",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hel's Valkyrie",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "HellHeart",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hellmanjr1",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hernandez483",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hexx_runner",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "HeyOrHiEllie",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hirokoshi",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "HollowWhispers",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hubba Bubble",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Husker2683",
+      "roles": [
+        "vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Hybrid_Fenrir",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "IAmACat09",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "IIaddvction",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Infurnoblade999",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Invalid_error",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Irismami17",
+      "roles": [
+        "epic-vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "JET BL4ZE",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "JYNX․vrc",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Jammy Jamss",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "JayBear06",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Jefa_The_Dog",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "JehnWolf",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "JinxedOracle",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Jj5150",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "JonathanBKG",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "K0RIII",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "KarmaGaming903",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kay3680",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kelceyelliane17",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kiba Salvator",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kirby the dream",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kirbyᴠʀ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "KitsuneFox88",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "KnomsAnklesBite",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Krystal417",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kuro spadeZ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Kuruyami_Akumu",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "KΔMΦ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LILYP4D",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LT․ Silver",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LazyDaisy69",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LelanaTheLegend",
+      "roles": [
+        "epic-vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lethality5565",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lil_Axel",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lillylycan21",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LoafyRosé",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LoanaSakura2024",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LordRyeal",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lovelysivan18",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lunabat560",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "LunarKitsuneVRC",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lunar_Estelle56",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lunar~Astria",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Lune23",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "M3TH0DMAN",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mako Tanaka",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Malware-XZ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MandaPanda347 8210",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Marius Pyrope",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Martlet_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Marzate007",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mattsmith1578",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Maxsnake2",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Melthane",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Meow-Jester",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Michelle21",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Midori-01",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Miles joestar",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Miradeath",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mitchy-poo",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mj10000",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mlady Kiyoko~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Moon_Puppy",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mothimiya",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MrD3m0nIc",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MrsJeepLover23",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ms°dizzydo",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Muffin_Chariot٭",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MuteZeroset",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MániShadowGhost",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Mɍƀłᵾɇ420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MϴTH",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "NULL-EXE",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "NebTR",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "NicoNomR0ut3r",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Nightlywolf420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Nightmare kill",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "NightmareIntent",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Nightmareskys",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "NukaColaGirl",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "NyxKitsu",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "OCUKADEN",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "OfficialMr420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Oftheartbeat",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "OgKay_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "OniAragami",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Onyesonwu",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "OnyxBunny28",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "OrangeandBlue",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Owen hikuri",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Panic bro 1",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "PastelMochi1123",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Peaceonearth13",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "PeachyOtter",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Perseustheshark",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Pheonix7734",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Pierluin",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Pinkymimi02",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Piperwaffles",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Pr3tzl3",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Pshelly",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Punkrockharleen",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "PuzzlingCryonix",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "P҉R҉A҉Z҉O҉S҉I҉N",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "QueenCorvo",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "QueenPandaPup",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RadWolf29",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RaeOfChaosVT",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ragnar_Dracmaw",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RandomShitGo",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ray1993",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RebaTheHmm",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Red leader Tord",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Remisakai",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Rex1hehry",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Rook the Rex",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Rook140",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RoriTheNoodle",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RoseEvergreen",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Roxy247",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ruined Knight",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "RustyBladed",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ruuin",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "S-Jαყ",
+      "roles": [
+        "vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SHADOWSIN2002",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Salamandy_Kitty",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Saturn_Aly19",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SchizoFuck",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ScorchingHeart",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Seeb29",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Shadecatva",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ShadowDeathWolf",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Shy Milly",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Silly pubby",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Silverlinks",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SinTheBlack",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SixSinz",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Skinwalkerirs",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SleepySiren",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Smolorangeking",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Soul_444",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Spire~Huxsly",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Star_spam",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Starlight_River",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "StarlitRaven",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "StayTrippy1",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "StephyLuvs",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "StereoHeartZ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "StillSquishyMfs",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Strun Dovah",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Stupid Foxes",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Subedoob",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SummerLillie420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Sunburst1210",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "SunfyreBee",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Sunrise~Wolf",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Super2711",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Sʜᴀᴅᴏᴡ ღ Kɪɴɢ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "S͓̽e͓̽i͓̽b͓̽a͓̽",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Sყɾυρ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "T4mr13l",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Talkierparty988",
+      "roles": [
+        "tip-jar",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Tayaimi",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ThatRandomFox17",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "The 0utlaw",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "The shattered",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TheCappro",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TheDarkQueen777",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TheGrimR3aper9_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TheIceDragonz",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TheOVRLord",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TheTrueViolet",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "The_Doctor Who",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Thunderstorm16",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Tierra_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Tigra Valentine",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Timothyboi69420",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Tipsy-Luck",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Toxi10",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Toxruii ೀ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Trickster_155",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Tundra FrostPup",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TurfyBloom30948",
+      "roles": [
+        "tip-jar",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "TʜᴇSʏɴᴅɪᴄᴀᴛᴇღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "U_N_I_T_Y_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "UnderfellSansAU",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "UnluckyCat1313",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Urora",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "V-21",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "VanyxVR",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Veles Steelwing",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "VengeanceOfHell",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Veyra Carmine ღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Vibes_vibing",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Virtual_Hitman a168",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "VixxxieBelle",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "WICKY101",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "William1987",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Wolfinguard",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Wombo1",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "XxCaveinxX",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "X~Bear~X",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "X·°SΛM~HΛM°·X",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "YuiNight",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zarcanin",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zaɱ_SƚaɾDaɯɳ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zed․",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zeek the fuzzy",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ZeldaLuver",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zero14151",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zexo_Venus56",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Zyx~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "_55Cactus55",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "_Psychic_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "_Sky2621",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "_в3яяуιѕgσηє_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "`Mivixღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "absoltee",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "analbumcover69",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "arianaghost",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "aria․534196 103e",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ashabash1990",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "b3v3rlyh1lls",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "banana_dudepr",
+      "roles": [
+        "epic-vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "beebevance2_ttv",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "boeserbauer",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "borisbuddy",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "chronovoid_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "cooldog281",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "crab_clan",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "critzeya",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "dawsonb101",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "deadroses82",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "dripp290",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "eclipse014",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "efreiter_09",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "elitegamer6464",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "eternalight",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "fvckles",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "gun7664",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "hax167859568791",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "heradeneft",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "idontkari",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "iloveYosh",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "im_bored_1109",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "jk'8",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "kai909iak",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "kawaiiwa",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "kiruagon",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "kofee4ka",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "lalaparis14 a1ed",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "lilnawk",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "lilwondie",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "littlemoouse",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "mamasloth1031",
+      "roles": [
+        "epic-vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "mågïk",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ninu_el19",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "phenomenon1359",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "pjcheetah",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "project_delta",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "rainbowdash fox",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "realsabregamer 8b43",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "retroshoe",
+      "roles": [
+        "epic-vip-supporter",
+        "vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "rosie୭ৎ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "signaleel",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "skythedēmon",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "spookadelicc",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "sweettrapVR",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "sɪɢʜʚĭɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "sʜɴᴀɪʟɢɪ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "sᴋᴇʟʟʏ_ᴠʀ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "sᴜᴢᴜᴋɪ~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "the elviscow",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "uniicornfart",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "vetkilldcttv",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "wcndm16",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "wingedwolf94loo",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "withered_foxy_",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "xMish",
+      "roles": [
+        "epic-vip-supporter",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "xΛПGΣᄂx",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "yvqnille",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "zanefoxgames",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~ QUEEN ~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~'pɛą'~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Amythest~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Astraeus_Star~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Meowzer24~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Nightingale~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~NightxGoldz~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~PJ-ren-kai~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Panda-Lin~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Qűêěñ~ķ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~SD-Rouge~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Samuskitty~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Starry Flynn~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Sʅҽҽρy_Zαყԃҽɳ~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~`Honesty`~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~ÃŁǏẼŅ_SĦĄŘĶ~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~ɴɪɢʜᴛ~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~֍Celeste֍~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "~Ｉ ｖ ｙ~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "¤Mimi_Evelynn¤",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "¤S҉p҉o҉o҉k҉y҉¤",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "°~0llieCat~°",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ºAkikoº",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "¿Ʉ₦₭₦ØW₦ ɄSɆR?",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "¿￣Ａｓｔｒｙｎ＿?",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ñÿx Ńīghtfâll",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "×~Gregg~×",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "×~MoonSharky~×",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "×~°Devotion°~×",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ĜḤX̌Ṣ̌ŦǦÏṚŁ666",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Łιgнт",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ŞØỮŁŁ€ŞŞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ŞΜØҜɆŘ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ṣ̌ňøŵŦĥëø",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ƧӨЯΣП",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ɖɛʍօռ ռɨɢɦȶʍǟʀɛ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʀxᴏ̨ᴜᴇsᴛᴛɪᴍᴏᴛʜʏ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚ Sυη AηgєƖ ɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚPhantomRoxɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚ·ɞ Stella ʚ·ɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚƈαɳԃყʂҽ̄ʝιɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚᴍɪʟᴋʏ ʀᴀɪɴଓ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚᴍʏᴍᴇʟᴏᴅʏɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚＤａｎｉω Ｄｏｌｌɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʚＫａｐｐａｇａｔｏｒɞ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʟi͛ɢʜᴛ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʟʊֆȶʄʊʟɦɛʟʟʄɨʀɛ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʟᴜɴᴀʀ_ᴏᴏᴢᴇ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ʟᴜᴍɪᴇʀᴇ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "˖ˋaʏᴇsʜa˖ˊ˗",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "˗ˏˋ༒֍Kuro֍༒ˎˊ˗",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "̷C̷Ӽʏpɦɛʀ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ΔTΩMIC",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Κrei",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ΜÿşťĩċåΙຯ༊ΒΙåžε",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ιηку¢σяяυρтιση",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "λ e t h e r",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "νєѕzтяιη",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ρнηтχмм~",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ςɱαгรɦαʅʅ ఌ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ωαѕρ-αятι¢кι",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ЯXBBIDBXППIΣ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "м3ll0W_KH0P3SH",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "тυrтl3dυcĸ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "֍Sassywitch֍",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "۞ Ivყ ۞",
+      "roles": [
+        "tip-jar",
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "۞ᴋɪʟʟᴇʀᴘʜᴏᴇɴɪx۞",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "۵CheshireKitty۵",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "۵ɮǟɮʏֆʊӄɨռǟ۵",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "୨Void༒Vinex୧",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "୨·˖༒Ąṣ̌ĥ༒˖·୧",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "୨ৎ-M̶o̶r̶a̶-୨ৎ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "୨୧єναηgєlιηє୨୧",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "୨୧ᴅᴜᴍᴘʟɪɴɢ୨୧",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "୨Ｍｉｋｏ୧",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ஐ ʟᴀᴢʏღsᴘɪʀɪᴛ ஐ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ಇˏˋMσхԋαRөȥεˊˎಇ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ෆMyanaෆ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ෆʚʍʀֆ_ʋɨʋɨɞෆ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "๑ଓ phosphorosଓ๑",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "๓ค๓ค ๒єคг",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༆Ñㄖvã_Řㄖx̌x̌î乇",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༆ƈǟռɖɨɛɖաǟʄʄʟɛ༆",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ AbyssQueen ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ ιηdιgσяαιη ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒0-0jojo0-0༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒C․0․R․N․H․U․B༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒D3VILS LUST༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒Dark_Eclipsa༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒Deadlyscorpio༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒Goddess~Rose༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒GroovyDoomie༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒Hori༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒KushAndRoses༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒Kαιȥα༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒Lady Lucent༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒MRS CELESTIAL༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒MSDEMONICLORD༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒MoonlitRider༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒MrsCipher༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒PolarBear༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒SŦʘͶΞЯ MΛGΞ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒VøidKushDøll༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒X̌§ḥøč̣ķýX̌༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒_ʋɛֆքɛʀ_༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒mōĉĥîღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒«ᴰʲ»༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒°LΛDY~HӨПΣYB°༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ƚԋσɾɳҽ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ɭยςкץ_ɈєรՇєг༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ʍʀֆ Ֆɨռ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ʚHarlequinʚ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ღʟɛxìʟøøღ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ᴄᴊ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ᴠᴀᴍᴘɪʀɪᴄʟovᴇ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒ＸｅｎｏＪｅｓｔｅｒ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༓ VӨID_PЦᄂƧΛЯ ༓",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺ ღ Ace ღ ༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺Aztec༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺PԋαɳƚσɱKιʂʂҽʂ༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺SɨnfᵾłდHɑɾłɇŷ༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺SɨnfᵾłდPøɨsøn༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺WitherZey༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺۵ᴅᴇᴠɪɴ۵༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺༒valsohigh༒༻",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༺༒ყєгคเ༒༺",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღ Abaddon",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღ LӨƧƬ ΛƧΉ ღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღBaby_Chaosღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღDʀᴜɴKɪᴅᴇᴀs༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღKirumi°Tojoღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღRueinedSoulღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღmoonfellღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღ~Rosie Starz~ღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღ~SinfulRaven~ღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღ˚ＷＰＮＺ˚ღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღ༒Athena_Rose༒ღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ღＥｒღ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ᴅʀᴇᴀᴍʏᴍᴏᴏɴ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ᴍɪʟᴋʏʏ۶ৎ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ᴘʀᴇᴛᴛʏʟɪʟᴀᴢᴢʏ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ᴛʀɪᴠɪᴀ ᴠᴀɴɪʟʟᴇ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ᴜɴʟᴜᴄᴋʏ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ᴠɪᴏʟᴇᴛ?",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "₦ēø₦CŘɆ₳ţøʀ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "♡Enso♡",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "《Kye_DXG》",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "《Sleepyhead》",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "《Vista~Gleam》",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "《Ãmber_Flames》",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "《༻Glaktus༻》",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "》MăŕşƁăŕş《",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "「ʟʏʀıᴄ」",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "「ᴄʀᴏᴡ ᴅᴀʀʟɪɴɢ」",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "『 Ｋ４１ＪＵ 』",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "『Crøw』",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "『Skooma』",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "〪〪〪¿",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "しろい＿せんし",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "シ セバスチャン・ミカエリス",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ツナイトウルフツ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ミEcstasyミ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "丂卩卂尺ㄒ卂几V",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "乃乇卂ㄩㄒㄚ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "乃ﾑ尺ｲんのﾚのﾶ乇W",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "愛mrgemerald愛",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "零SυɠαɾBυɳɳყ零",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "︶ ε ୨Byte୧ з ︶",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "＋Kitty＋",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "＠ Wᴀɪѕᴛᴇᴅ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ＭｉｌｌｙＴｈｅＰｕｒＣａｔ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ＭｒｓＪｅｓｔｅｒ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Ｓｔｏｎｅｄ ＪＪ ぽブか",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "｜νєиσм",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "｡°Kiyomizu°｡",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ﾌ乇ｲｲ ﾚのｷｲ",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "ﾒSlayerﾒ",
+      "roles": [
+        "discord-member"
+      ]
+    }
+  ]
+}
