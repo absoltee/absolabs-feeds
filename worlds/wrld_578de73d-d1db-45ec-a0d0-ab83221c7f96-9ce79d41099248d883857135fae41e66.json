@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_578de73d-d1db-45ec-a0d0-ab83221c7f96",
-  "generatedAt": "2026-12-15T08:59:33.644Z",
+  "generatedAt": "2026-12-15T16:43:03.377Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -476,6 +476,13 @@
     {
       "displayName": "CasualPixel",
       "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "Casualchaos",
+      "roles": [
+        "epic-vip-supporter",
         "discord-member"
       ]
     },
