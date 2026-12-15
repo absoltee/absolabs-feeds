@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_578de73d-d1db-45ec-a0d0-ab83221c7f96",
-  "generatedAt": "2026-12-14T22:31:32.774Z",
+  "generatedAt": "2026-12-15T08:59:33.644Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -1848,12 +1848,6 @@
     },
     {
       "displayName": "Strun Dovah",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "Stupid Foxes",
       "roles": [
         "discord-member"
       ]
