@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_595d7415-32a1-4d48-a2a5-3b4a8c37f473",
-  "generatedAt": "2026-12-16T08:59:33.647Z",
+  "generatedAt": "2026-12-17T08:59:33.627Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -1524,12 +1524,6 @@
     },
     {
       "displayName": "Perseustheshark",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "Pheonix7734",
       "roles": [
         "discord-member"
       ]
