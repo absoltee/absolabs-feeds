@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_595d7415-32a1-4d48-a2a5-3b4a8c37f473",
-  "generatedAt": "2026-12-17T08:59:33.627Z",
+  "generatedAt": "2026-12-18T08:59:35.848Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -1896,12 +1896,6 @@
       ]
     },
     {
-      "displayName": "S͓̽e͓̽i͓̽b͓̽a͓̽",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
       "displayName": "Sყɾυρ",
       "roles": [
         "discord-member"
@@ -2115,12 +2109,6 @@
     },
     {
       "displayName": "Virtual_Hitman a168",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "VixxxieBelle",
       "roles": [
         "discord-member"
       ]
@@ -2527,7 +2515,6 @@
       "displayName": "retroshoe",
       "roles": [
         "epic-vip-supporter",
-        "vip-supporter",
         "discord-member"
       ]
     },
