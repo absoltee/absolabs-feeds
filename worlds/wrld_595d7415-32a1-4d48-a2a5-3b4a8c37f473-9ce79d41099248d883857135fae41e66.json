@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_595d7415-32a1-4d48-a2a5-3b4a8c37f473",
-  "generatedAt": "2026-12-23T08:59:34.066Z",
+  "generatedAt": "2026-12-24T08:59:35.760Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -1230,12 +1230,6 @@
       ]
     },
     {
-      "displayName": "M3TH0DMAN",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
       "displayName": "Mako Tanaka",
       "roles": [
         "discord-member"
@@ -2459,12 +2453,6 @@
     },
     {
       "displayName": "lilwondie",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "littlemoouse",
       "roles": [
         "discord-member"
       ]
