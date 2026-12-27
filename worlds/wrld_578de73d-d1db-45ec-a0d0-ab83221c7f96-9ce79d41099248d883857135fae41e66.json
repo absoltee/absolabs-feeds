@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_578de73d-d1db-45ec-a0d0-ab83221c7f96",
-  "generatedAt": "2026-12-27T08:59:33.019Z",
+  "generatedAt": "2026-12-27T20:47:06.474Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -240,6 +240,12 @@
     },
     {
       "displayName": "Angel Cookies",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AnimeWolf101",
       "roles": [
         "discord-member"
       ]
@@ -3145,6 +3151,12 @@
       ]
     },
     {
+      "displayName": "༒DЯΛVΣП_FӨЯGΣЯ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
       "displayName": "༒Goddess~Rose༒",
       "roles": [
         "discord-member"
@@ -3170,12 +3182,6 @@
     },
     {
       "displayName": "༒Kαιȥα༒",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "༒Lady Lucent༒",
       "roles": [
         "discord-member"
       ]
@@ -3254,12 +3260,6 @@
     },
     {
       "displayName": "༒ƚԋσɾɳҽ༒",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "༒ɭยςкץ_ɈєรՇєг༒",
       "roles": [
         "discord-member"
       ]
@@ -3608,6 +3608,12 @@
     },
     {
       "displayName": "＋Kitty＋",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "＋Mᴏᴏɴʟɪɢʜᴛ＋",
       "roles": [
         "discord-member"
       ]
