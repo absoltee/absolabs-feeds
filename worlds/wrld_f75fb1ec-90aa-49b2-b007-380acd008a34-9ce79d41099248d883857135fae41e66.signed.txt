@@ -1,8 +1,8 @@
-ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798361980 872feab22fe244ed29eddc30cc1137d3bbd8ef90650b49befe619d0e5bb77d3dbaa9781e03f12ca123df513b1d7213885534f62d7b1ff0062b2396526b3e0c5f201322a47fadb0fa1c0054642c694bdc27359fae1e6641b6a5127d330dc6dd0047729ed203e6b375c07de749200c2b2b429abe139c0d0a9b1ba59c2987e98604536606637996327eca478d30d47424debc0aed5b68a9cb5a4e829d9a531afb1473e309ecc741cce1694a15d9bb0cfdadc4d39f59e23a29747188f291ac68f97009f5fdcb4b5911211ae323fbf6a4142a1757d22b66dce51c21e05a9f04d8a7aaabef79f8364ffa0f3bb017d41b7855ebe94f6238ed11d1e988a2eaf7c1f1d630 361f094700449d04189ddd458f42adc2c13881ac77411cd213b88e7a2896de7395288fcc02eacb187310c54690a438fb274bf7c3beb73280ab0a13a0a391baa391f8770e4d3570a6bba90e298224b68d4c5046c0c82155562791580e6e9a8a9eda6efb5859bfd03d04b16f0ef49879529a8fcb39f404dc0e1a91d024c8df26bbad80983c6fe80d43c6ebae61dedef3d0f550ee6cf984ed9aace1ac2c212037a358a2d6dbe24de24d716007ad6a2a6a9394e77b5b21cd241c0f4dbe5c60f14e87f5aa6031afb9fc2537f38b279cbc05ba2b6adbc4cbfd15642d1102ee694e30c570a76ca7fdd6dae3d94f3733288688688e6106c1e1e444784a11a4f11d811df5317bd176bfdf7167175dc8a238f1e4c202cc19829619ab52253907c1d7ae6a2ce0bcd888f4fbaf249bf9b3fdcc6fc3f511fb400243ced8d0a369fb6bf978280b1ec89e84a3b3b8517d4f40dfc537befa1952d5c32bf5d742c5b6a185ac697b49e62ac150f098335c0d3c30e6a798e7dbda0fbedfbdc9af59fede5e1dca51aec587174cd53cfffa90b22b4b3a463c6b3b02954fdd2f3f4b576e42c8d719d30ed31bdd55d6ecb96f0e48da6f604c67ee479d69e79065c2e19891638dea7e72017653b148a0c8d8efd621ce46eb5bd1d2734146d438e5cb57bd2f21880e4ec1077a91d46ee8fbaffb26f410924b045fd0a203e7f158739fd582cbd916c754cbadaa
+ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798404434 5b4df013d5c5fe5ded0d67810c4fa1879e93fac557b47a18cd47052081b5b36c66132e58e3eceaee75634f9ce58bddf9974d67ba21bc52744cb448137444fc29399ebb41ee8e146753c3145f2838cce367696d31a09ff5f85896564a2667675aa7d8b0e8fe7b0b98df524cbe6a08636689fe9b4e0fd7453f57262fcfc4a1af7ed5c5ee255379f94a59f34c756991ec9b0624c10a5c464403cef5436129440c614376af80bb6e61167466c10be9e7575c02e5dcc6c9ae449edd0b668d8b8a67b149ff1e59df0b9169dd06708084c3acd81a96dbddf01ce6d105fc122066d9d614a8b5d945286dba213cd974b3cf4d61ac2a4fde440d030c92e0b5b5993a791db7 10ac842cb2368bbc9ffb83d6868368b93c573a8dd20ffd765c7598edc07fbb8a4f33bf56e4765265b134a19f95470bcd374bc313406af23e9a4bd7b9cade7ad42194f4f3fdbf1790fb4212db0c1876dad2ec7f17bd92f4f29082ff69c70483a1c4ecf862c279749fcb39249ab9822c20297c347d12ba073346bd368931fa8180acdd33b46de99baed1d2aafd6fe4090e4cd5a097767a5cede06ac919945c259edd996d31b81081143fc08893fd2f5e163c1287cec7bcb37cd2cccd6dab00fc72151706a3eea63c006c9ffb2ec7fa5e48d534ee76b54b98477c85ff18e74615a233917e4a8c64021db0c6afcb152681e1e3769373cb346e45cb26a2cb809a79f55e91960eb3cadb5e280f602e1429cd802a1a2ffa72e58bf5a594f500f6330290640ca7eef6621a49bea43008f99b36554055c724d9dec301c7cf5726ca5f558f366f34613b0a791233dc31ea0f4e74d2f7b8cc8a185435f91117c398dd5b6999578e8b406da57701394445ea27c0a6de03225b9679a0fe0c4f1458eb6fd041f7ed4c4a714a404d4a0ab4c8e59eb28a523af1e7ff47142e6884d13611abfe36060708ab2a112949bdb1efabf574235389323017c8504ea248ee6cd96f66f52ba29e1d0c5a2770cd0efdbfb08b3ba35b1cd213c8d84dd7d51a51f4cb9a442e5baedd00ce39a9653467da00d51038b509083a0eed8d6ef8ed8e0eb1701cfd4fe2a7
 {
   "version": 1,
   "worldId": "wrld_f75fb1ec-90aa-49b2-b007-380acd008a34",
-  "generatedAt": "2026-12-27T08:59:33.019Z",
+  "generatedAt": "2026-12-27T20:47:06.474Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -241,6 +241,12 @@ ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798361980 872f
     },
     {
       "displayName": "Angel Cookies",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "AnimeWolf101",
       "roles": [
         "discord-member"
       ]
@@ -3146,6 +3152,12 @@ ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798361980 872f
       ]
     },
     {
+      "displayName": "༒DЯΛVΣП_FӨЯGΣЯ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
       "displayName": "༒Goddess~Rose༒",
       "roles": [
         "discord-member"
@@ -3171,12 +3183,6 @@ ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798361980 872f
     },
     {
       "displayName": "༒Kαιȥα༒",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "༒Lady Lucent༒",
       "roles": [
         "discord-member"
       ]
@@ -3255,12 +3261,6 @@ ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798361980 872f
     },
     {
       "displayName": "༒ƚԋσɾɳҽ༒",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "༒ɭยςкץ_ɈєรՇєг༒",
       "roles": [
         "discord-member"
       ]
@@ -3609,6 +3609,12 @@ ABSOLABS-SIG1 6e008da2 wrld_f75fb1ec-90aa-49b2-b007-380acd008a34 1798361980 872f
     },
     {
       "displayName": "＋Kitty＋",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "＋Mᴏᴏɴʟɪɢʜᴛ＋",
       "roles": [
         "discord-member"
       ]
