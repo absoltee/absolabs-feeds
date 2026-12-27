@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_f75fb1ec-90aa-49b2-b007-380acd008a34",
-  "generatedAt": "2026-12-26T08:59:34.417Z",
+  "generatedAt": "2026-12-27T08:59:33.019Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -710,12 +710,6 @@
       ]
     },
     {
-      "displayName": "DonkeyNowYT",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
       "displayName": "DreadNight04",
       "roles": [
         "discord-member"
@@ -1219,12 +1213,6 @@
     },
     {
       "displayName": "Lunar~Astria",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "Lune23",
       "roles": [
         "discord-member"
       ]
@@ -2247,12 +2235,6 @@
       ]
     },
     {
-      "displayName": "analbumcover69",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
       "displayName": "arianaghost",
       "roles": [
         "discord-member"
@@ -2309,12 +2291,6 @@
     },
     {
       "displayName": "cooldog281",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "crab_clan",
       "roles": [
         "discord-member"
       ]
@@ -3021,7 +2997,6 @@
     {
       "displayName": "۞ Ivყ ۞",
       "roles": [
-        "tip-jar",
         "discord-member"
       ]
     },
