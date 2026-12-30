@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_11c13b9f-53de-47ac-ac32-270e156b4ba2",
-  "generatedAt": "2026-12-29T08:59:34.275Z",
+  "generatedAt": "2026-12-30T08:59:33.844Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -1127,12 +1127,6 @@
       ]
     },
     {
-      "displayName": "KΔMΦ",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
       "displayName": "LILYP4D",
       "roles": [
         "discord-member"
@@ -1291,6 +1285,12 @@
     },
     {
       "displayName": "Midori-01",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "MikeSparkC",
       "roles": [
         "discord-member"
       ]
@@ -3291,6 +3291,12 @@
     },
     {
       "displayName": "༒ᴠᴀᴍᴘɪʀɪᴄʟovᴇ༒",
+      "roles": [
+        "discord-member"
+      ]
+    },
+    {
+      "displayName": "༒﹏Ζαɳԃ3ɾ﹏༒",
       "roles": [
         "discord-member"
       ]
