@@ -1,7 +1,7 @@
 {
   "version": 1,
   "worldId": "wrld_f75fb1ec-90aa-49b2-b007-380acd008a34",
-  "generatedAt": "2027-01-01T08:59:33.774Z",
+  "generatedAt": "2027-01-02T08:59:33.843Z",
   "refreshAfterSeconds": 300,
   "roles": [
     {
@@ -1725,12 +1725,6 @@
     },
     {
       "displayName": "Seeb29",
-      "roles": [
-        "discord-member"
-      ]
-    },
-    {
-      "displayName": "Shadecatva",
       "roles": [
         "discord-member"
       ]
